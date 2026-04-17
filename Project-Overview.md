@@ -3,6 +3,9 @@
 ## Project Overview: 
 This project is a user‑space **8086 emulator** that runs inside a Yocto‑built Linux image and is validated in QEMU. The emulator will include an instruction decoder, memory model, I/O hooks, a deterministic regression test suite, and a systemd service so the emulator runs automatically on boot. The goal is to demonstrate low‑level systems engineering: cross‑compilation, deterministic testing, performance profiling, and Yocto integration.
 
+## Block Diagram
+![alt](https://raw.githubusercontent.com/sana-all/EmuX/refs/heads/main/system_model.png)
+
 ## Target Build System
 - **Yocto** is the chosen build system to customize and streamline the build for Raspberry Pi 3 B+.
 
