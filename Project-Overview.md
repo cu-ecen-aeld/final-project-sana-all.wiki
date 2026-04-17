@@ -29,6 +29,12 @@ Pi 3 B+ gives a good balance of CPU performance, community BSP support (meta‑r
 - Validation by booting Yocto images in QEMU from CI, running the regression suite on each build.
 - Package everything as a Yocto recipe and systemd service so the emulator boots reproducibly on a Raspberry Pi 3 B+.
 
+## Shared Material
+
+This project uses yocto build setup covered in this AESD course.
+
+- Running yocto on Raspberry Pi Yocto: https://docs.yoctoproject.org/
+
 ## Source Code Organization
 - **Yocto Build System Repository**: [final-project-sana-all](https://github.com/cu-ecen-aeld/final-project-sana-all)
 
